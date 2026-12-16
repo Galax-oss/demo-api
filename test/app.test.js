@@ -4,7 +4,7 @@ describe('API', () => {
   test('GET /health renvoie ok', async () => {
     const res = await request(app).get('/health');
     expect(res.statusCode).toBe(200);
-    expect(res.body.status).toBe('ko');
+    expect(res.body.status).toBe('ok');
   });
   test('GET /api/hello renvoie un message', async () => {
     const res = await request(app).get('/api/hello');
